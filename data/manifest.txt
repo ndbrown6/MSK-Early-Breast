@@ -1,0 +1,70 @@
+patient_id	sample_id	is_tumor_yes_no	is_plasma_yes_no	time_point
+BC01	BC01-N	No	No	NA
+BC01	BC01-P1	Yes	Yes	on-treatment
+BC01	BC01-T	Yes	No	pre-treatment
+BC01	BC01-T2	Yes	No	post-treatment
+BC02	BC02-N	No	No	NA
+BC02	BC02-P1	Yes	Yes	on-treatment
+BC02	BC02-T	Yes	No	pre-treatment
+BC02	BZ340691-T	Yes	No	follow-up recurrence
+BC03	BC03-N	No	No	NA
+BC03	BC03-P1	Yes	Yes	on-treatment
+BC03	BC03-T	Yes	No	pre-treatment
+BC04	BC04-N	No	No	NA
+BC04	BC04-P1	Yes	Yes	on-treatment
+BC04	BC04-T	Yes	No	pre-treatment
+BC04	BC04-T2	Yes	No	post-treatment
+BC05	BC05-N	No	No	NA
+BC05	BC05-P1	Yes	Yes	on-treatment
+BC05	BC05-T	Yes	No	pre-treatment
+BC06	BC06-N	No	No	NA
+BC06	BC06-P1	Yes	Yes	on-treatment
+BC06	BC06-T	Yes	No	pre-treatment
+BC07	BC07-N	No	No	NA
+BC07	BC07-P1	Yes	Yes	on-treatment
+BC07	BC07-T	Yes	No	pre-treatment
+BC07	BC07-T2	Yes	No	post-treatment
+BC07	LE984537-T	Yes	No	follow-up recurrence
+BC07	UO030693-T	Yes	No	follow-up recurrence
+BC08	BC08-N	No	No	NA
+BC08	BC08-P1	Yes	Yes	on-treatment
+BC08	BC08-T	Yes	No	pre-treatment
+BC08	BC08-T2	Yes	No	post-treatment
+BC09	BC09-N	No	No	NA
+BC09	BC09-P1	Yes	Yes	on-treatment
+BC09	BC09-T	Yes	No	pre-treatment
+BC09	BC09-T2	Yes	No	post-treatment
+BC10	BC10-N	No	No	NA
+BC10	BC10-P1	Yes	Yes	on-treatment
+BC10	BC10-T2	Yes	No	post-treatment
+BC10	WA450553-T	Yes	No	follow-up recurrence
+BC10	OI612646-T	Yes	No	follow-up recurrence
+BC10	YW750609-T	Yes	No	follow-up recurrence
+BC12	BC12-N	No	No	NA
+BC12	BC12-P1	Yes	Yes	on-treatment
+BC12	BC12-T	Yes	No	pre-treatment
+BC13	BC13-N	No	No	NA
+BC13	BC13-P1	Yes	Yes	on-treatment
+BC13	BC13-T	Yes	No	pre-treatment
+BC14	BC14-N	No	No	NA
+BC14	BC14-P1	Yes	Yes	on-treatment
+BC14	BC14-T2	Yes	No	post-treatment
+BC15	BC15-N	No	No	NA
+BC15	BC15-P1	Yes	Yes	on-treatment
+BC15	BC15-T2	Yes	No	post-treatment
+BC16	BC16-N	No	No	NA
+BC16	BC16-P1	Yes	Yes	on-treatment
+BC16	BC16-T	Yes	No	pre-treatment
+BC17	BC17-N	No	No	NA
+BC17	BC17-P1	Yes	Yes	on-treatment
+BC17	BC17-T	Yes	No	pre-treatment
+BC18	BC18-N	No	No	NA
+BC18	BC18-P1	Yes	Yes	on-treatment
+BC18	BC18-T2	Yes	No	post-treatment
+BC20	BC20-N	No	No	NA
+BC20	BC20-P1	Yes	Yes	on-treatment
+BC20	BC20-T1	Yes	No	pre-treatment
+BC20	BC20-T2	Yes	No	post-treatment
+BC21	BC21-N	No	No	NA
+BC21	BC21-P1	Yes	Yes	on-treatment
+BC21	BC21-T2	Yes	No	post-treatment
